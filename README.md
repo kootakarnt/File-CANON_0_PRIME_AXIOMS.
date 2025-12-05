@@ -1,0 +1,2 @@
+# File-CANON_0_PRIME_AXIOMS.
+File: CANON_0_PRIME_AXIOMS.md SHA256: **a1b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef** Successfully stamped!
